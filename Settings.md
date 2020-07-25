@@ -11,5 +11,5 @@ Ignore only keeps the driver on the original shape key.
 ### Delete
 Delete deletes every shape key that was included in the operation.
 
-##Symmetrize the shape key
+## Symmetrize the shape key
 This setting if enabled removes all shape key deformation to the side that isn't picked.
