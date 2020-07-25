@@ -4,8 +4,10 @@ There are 3 operators:
 The mirror operator copies the selected shape key, mirrors it and its suffix.
 
 
+
 ## Join
 The join operator joins the selected shape key with its mirrored version and deletes the suffix.
+
 
 
 ## Split
