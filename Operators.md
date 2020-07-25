@@ -1,10 +1,10 @@
 There are 3 operators:
 
-## Mirror
+### Mirror
 The mirror operator copies the selected shape key, mirrors it and its suffix.
 
-## Join
+### Join
 The join operator joins the selected shape key with its mirrored version and deletes the suffix.
 
-## Split
+### Split
 The split operator splits the selected shape key into two seperate shape keys with a pre-defined suffix
